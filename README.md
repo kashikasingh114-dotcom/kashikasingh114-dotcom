@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👩‍💻 Kashika Singh
 
-<!--
-**kashikasingh114-dotcom/kashikasingh114-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | 💡 Python Developer | 🌐 Web Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+## 🚀 About Me
+- Passionate about building real-world applications  
+- Strong interest in Python, Web Development, and Problem Solving  
+- Currently learning full-stack development and DSA  
+
+---
+
+## 💼 Projects
+
+### 📸 ReelGramm (Instagram Clone)
+- Social media web app built using Streamlit  
+- Features: posts, likes, comments, follow system, profiles  
+
+### 📋 Task Manager App
+- Task management system with authentication  
+- Features: calendar, progress tracking, dark/light mode  
+
+---
+
+## 🛠️ Tech Stack
+Python | JavaScript | HTML | CSS | Streamlit | Git | GitHub  
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/kashika-singh-9b4890373  
+- GitHub: https://github.com/kashikasingh114-dotcom 
 - ⚡ Fun fact: ...
 -->
