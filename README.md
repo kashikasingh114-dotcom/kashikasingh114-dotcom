@@ -1,6 +1,6 @@
 # 👩‍💻 Kashika Singh
 
-Web Developer | Python Developer | Streamlit | Frontend (HTML/CSS/JS)
+Software Developer | Python Developer | Streamlit | Frontend (HTML/CSS/JS)
 
 🚀 Building interactive web applications & improving problem-solving skills  
 🎯 Focused on real-world projects and clean UI/UX  
@@ -9,7 +9,7 @@ Web Developer | Python Developer | Streamlit | Frontend (HTML/CSS/JS)
 
 ## 🚀 About Me
 - Passionate about building real-world applications  
-- Strong interest in Python, Web Development, and Problem Solving  
+- Strong interest in Python, Software Development, and Problem Solving  
 - Currently learning full-stack development and DSA  
 
 ---
